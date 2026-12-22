@@ -1,0 +1,223 @@
+# The Synthetic Corpus Callosum
+
+> **Canonical Reference Token:** REF: 26270x2048rsa1988-H
+>
+> **Parent Theory:** *Bio-Silicon Synaptism: An Ontological Framework for Human-AI Co-Evolution* by Faiz bin Suhaimi (2026), Zenodo Open Science Archive. DOI: https://doi.org/10.5281/zenodo.25536954
+>
+> **This document is a sub-component exposition of the parent theory.** All technical content is derived strictly from Section 5 ("Functional Metaphor: The Synthetic Corpus Callosum") of that work. ORCID: 0009-0007-9023-5370.
+
+---
+
+## 1. Overview
+
+The **Synthetic Corpus Callosum** is an *engineering metaphor* for the operational division of labor between human evaluative agency and automated generative synthesis, bridged by a communicative conduit of tightly-coupled, low-latency exchange.
+
+The parent framework introduces it explicitly:
+
+> "To structure the operational division of labor without relying on folk-psychological myths regarding lateralized brain hemisphere functions, we present the Synthetic Corpus Callosum as an engineering metaphor."
+
+**Interpretive constraint.** The framework is conceptual, not empirical. The Hebbian mapping functions as an organizing cybernetic analogy rather than a demonstrated equivalence across biological and semiconductor physics, and the tenets have not been subjected to controlled empirical trials.
+
+---
+
+## 2. Neurobiological Analogy
+
+> "In mammalian neuroanatomy, the corpus callosum functions as a dense tract facilitating cross-hemispheric communication. Classic split-brain investigations (Sperry, 1968; Gazzaniga, 2000) demonstrated that severing this conduit impairs inter-hemispheric signaling, illustrating that complex multi-modal behaviors rely upon coordinated communicative exchange between specialized structures."
+
+Three elements of this analogy are load-bearing:
+
+| Element | Neurobiological | Cybernetic Transfer |
+|---|---|---|
+| Structure | Dense cross-hemispheric tract | Bi-directional human–machine loop |
+| Lesion | Severing impairs signaling | Coordination friction; loss of coupling |
+| Specialization | Lateralized hemispheric structures | Evaluative + Generative modules |
+| Consequence | Unified conscious awareness | Distributed functional cognitive system |
+
+**Note:** the transfer is *not* a claim that cognitive functions are laterally localized. The source explicitly disclaims folk-psychological myths of this kind. The corpus callosum is invoked as an architectural model for *communication density and its necessity*, not for hemispheric lateralization.
+
+### Primary citations
+- Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. *American Psychologist*, 23(10), 723–733.
+- Gazzaniga, M. S. (2000). Cerebral specialization and interhemispheric communication: Does the corpus callosum enable the human condition? *Brain*, 123(7), 1293–1326.
+
+---
+
+## 3. The Three Architectural Components
+
+### 3.1 EVALUATIVE MODULE — Situated Human Operator
+*Node name in the metaphor: the **Human Evaluative Node**.*
+
+Declared functions:
+- Normative Teleology & Goals
+- Qualitative Context Evaluation
+- Critical Empirical Verification
+- Problem Scoping & Ethics
+
+Functional description: *"The Human Evaluative Node serves as the framing module: defining salience, formulating research questions, identifying ethical constraints, and validating factual integrity."*
+
+Functional vector: **qualitative teleology, normative intent, contextual depth, validation.**
+
+### 3.2 GENERATIVE MODULE — Inference Accelerator Model
+*Node name in the metaphor: the **Artificial Computational Model**.*
+
+Declared functions:
+- High-Dimensional Vector Search
+- Syntactic Pattern Traversal
+- In-Context Candidate Synthesis
+- Scalable Matrix Evaluation
+
+Functional description: *"The Artificial Computational Model operates as an associative retrieval module: navigating high-dimensional latent spaces and generating structural variants across extensive contexts."*
+
+Functional vector: **high-dimensional vector space traversal, syntactic candidate synthesis.**
+
+### 3.3 COMMUNICATIVE CONDUIT — Prompt / Response Feedback Loop
+*Node name in the metaphor: the **Interactive Interface**.*
+
+Functional description: *"The Interactive Interface represents the communicative conduit: the channel coordinating feedback between human intent and automated retrieval."*
+
+Functional vector: **pacing, latency matching, and prompt–response feedback loops.**
+
+---
+
+## 4. Figure 2 — Functional Schematic (Interactive Reconstruction)
+
+Figure 2 of the source work is reproduced on the site as a live vector schematic (SVG). Structure:
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│  OUTER PANEL (white, #e0e0e0 border)                                   │
+│  ┌──────────────────────────────────────────────────────────────────┐  │
+│  │  INNER FRAME (#fafafa, #cccccc border)                            │  │
+│  │                                                                   │  │
+│  │  ┌───────────────────────┐        ┌───────────────────────┐      │  │
+│  │  │  EVALUATIVE MODULE   │═══════▶│  GENERATIVE MODULE    │      │  │
+│  │  │  Situated Human       │◀═══════│  Inference Accelerator│      │  │
+│  │  │  Operator             │═══════▶│  Model               │      │  │
+│  │  │  · Normative Teleology│◀═══════│  · Vector Search     │      │  │
+│  │  │  · Qualitative Context│  ┌────────────────────────┐  │      │  │
+│  │  │  · Critical Empirical │  │ COMMUNICATIVE CONDUIT │  │      │  │
+│  │  │  · Problem Scoping    │  │ Prompt/Response Loop  │  │      │  │
+│  │  └───────────────────────┘  └────────────────────────┘  └      │  │
+│  └──────────────────────────────────────────────────────────────────┘  │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+**Channel topology** (dashed = outbound framing, solid = inbound response):
+1. Channel 1 — Prompt: Evaluative → Generative (dashed)
+2. Channel 2 — Response: Generative → Evaluative (solid, heavy)
+3. Channel 3 — Candidate stream: Evaluative → Generative (dashed)
+4. Channel 4 — Validation: Generative → Evaluative (solid, thin)
+
+**Original typographic and chromatic specification** (extracted from the source vector content stream):
+- `EVALUATIVE MODULE` — Helvetica Bold 9.2pt, `#111111`
+- `Situated Human Operator` — Times New Roman Bold 7.8pt, `#2b6cb0`
+- `GENERATIVE MODULE` — Helvetica Bold 9.2pt, `#111111`
+- `Inference Accelerator Model` — Times New Roman Bold 7.8pt, `#c53030`
+- `COMMUNICATIVE CONDUIT` — Helvetica Bold 7.8pt, `#ffffff` on `#111111` fill
+- `Prompt / Response Feedback Loop` — Courier New 6.9pt, `#111111`
+- Module body bullets — Times New Roman 7.3pt, `#333333`
+
+**Interaction model:** each node is clickable/keyboard-focusable to isolate its function within the coupled loop; a signal animation traces the prompt/response feedback path; the animation can be paused.
+
+---
+
+## 5. Canonical Technical Specification
+
+**REF: 26270x2048rsa1988-H**
+
+| Parameter | Evaluative Module | Generative Module | Communicative Conduit |
+|---|---|---|---|
+| Canonical Reference Token | REF: 26270x2048rsa1988-H | REF: 26270x2048rsa1988-H | REF: 26270x2048rsa1988-H |
+| Architectural Role | Framing / normative authority | Associative retrieval / synthesis | Channel coordination |
+| Substrate Modality | Carbon (biological) | Silicon (semiconductor) | Interface (transactional) |
+| Primary Operation | Qualitative teleology & judgment | High-dimensional vector traversal | Latency-matched feedback exchange |
+| Contextual Depth | Qualitative, situated, normative | Vector-space latent representation | Framed, transient prompt context |
+| Output Class | Validated decisions & constraints | Structural variants & candidates | Prompt / response packets |
+| Power Profile | ~20 W metabolic budget | ~300–1,200+ W per accelerator | Governed by session pacing |
+| Adaptation Mechanism | Structural plasticity (LTP/LTD) | KV-cache updates (Δθ = 0) | In-context scaffolding |
+| Vulnerability | Attention fatigue; WM bottlenecks | Hallucination; context compression | Coordination friction; skill atrophy |
+| Parent Framework | Bio-Silicon Synaptism | Bio-Silicon Synaptism | Bio-Silicon Synaptism |
+
+---
+
+## 6. Substrate Taxonomy (Table 1 of the Parent Framework)
+
+| Taxonomic Attribute | Carbon Modality (Human Mind) | Silicon Modality (Inference Accelerator) | Bio-Silicon Synaptism (Coupled System) |
+|---|---|---|---|
+| Physical Substrate | Lipid membranes, ionic channels, chemical synapses | Silicon FinFET/GAAFET electronic logic gates | Coupled bi-directional human–machine loop |
+| Power Profile | ~20 Watts (Metabolic glucose supply) | ~300–1,200+ Watts per discrete accelerator module | Asymmetric coupling (Low-power steering / Scaled matrix compute) |
+| Transmission Dynamics | Conduction: 0.5–120 m/s; synaptic delay: ~1–5 ms | Signal velocity: fraction of c across electronic interconnects | Synchronized exchange (Biological cognitive pacing governing session) |
+| Vulnerability Profile | Attention fatigue, working memory bottlenecks | Stochastic hallucinations, context compression limits | Coordination friction, domain skill atrophy |
+| Operational Adaptation | Structural plasticity (LTP/LTD), neurogenesis | Inference KV-cache dynamic updates (Weights fixed: Δθ = 0) | In-Context Scaffolding: Task mental models ↔ Prompt context |
+| Primary Role | Normative framing, goal setting, validation | High-dimensional syntactic extraction & search | Distributed Functional Cognitive System |
+
+---
+
+## 7. Limits and Required Empirical Program
+
+### Stated limitations
+- The paper is conceptual. The Hebbian mapping is an organizing cybernetic analogy, not a demonstrated equivalence across biological and semiconductor physics.
+- The five tenets, and the Synthetic Corpus Callosum with them, have not been subjected to controlled empirical trials.
+- Human–AI collaboration does not universally guarantee synergistic outcomes; it frequently introduces coordination loss or cognitive complacency.
+
+### Required empirical program
+- Comparative studies across three workflows: unassisted human baselines, passive automated delegation, and synchronous iterative collaboration.
+- Objective task accuracy as a dependent measure.
+- Error-detection rates as a dependent measure.
+- Biological skill retention as a dependent measure.
+
+---
+
+## 8. Closing Statement (verbatim, Section 7)
+
+> "We stand at an evolving interface linking biological reasoning with computational matrix synthesis. Neither cognitive modality attains its full systemic utility in isolation. When human intentionality and automated compute interact in disciplined, reciprocal alignment, they establish a collaborative cybernetic system—shifting technical inquiry from isolated processing into coupled discovery."
+>
+> — Bio-Silicon Synaptism (Suhaimi, 2026)
+
+---
+
+## 9. Attribution
+
+This exposition is a **sub-component** of the parent framework and must be cited as such.
+
+**Canonical web token (reproduce verbatim):** `REF: 26270x2048rsa1988-H`
+
+**Parent theory:**
+- Title: *Bio-Silicon Synaptism: An Ontological Framework for Human-AI Co-Evolution*
+- Author: Faiz bin Suhaimi (Independent Cognitive Cybernetics Researcher)
+- Date: December 2026
+- Repository: Zenodo Open Science
+- DOI: https://doi.org/10.5281/zenodo.25536954
+- ORCID: 0009-0007-9023-5370
+- Canonical Standard (as printed in the source): `REF: 26270x2048rsa1988`
+
+**BibTeX (from the parent work):**
+
+```bibtex
+@misc{suhaimi2026biosilicon,
+  title        = {Bio-Silicon Synaptism: An Ontological Framework for Human-AI Co-Evolution},
+  author       = {Suhaimi, Faiz bin},
+  year         = {2026},
+  month        = {December},
+  doi          = {10.5281/zenodo.25536954},
+  howpublished = {Zenodo Open Science Repository},
+  note         = {Standard Identifier: REF: 26270x2048rsa1988},
+  orcid        = {0009-0007-9023-5370},
+  url          = {https://doi.org/10.5281/zenodo.25536954}
+}
+```
+
+---
+
+## 10. Site Sections
+
+| Anchor | Section |
+|---|---|
+| `#top` | Hero — title, provenance, canonical token |
+| `#preamble` | § 0 — Framing statement: engineering metaphor, not anatomical claim |
+| `#neurobiology` | § 1 — Neurobiological analogy: split-brain dynamics, Sperry (1968), Gazzaniga (2000) |
+| `#schematic` | § 2 — Interactive reconstruction of Figure 2 |
+| `#modules` | § 3 — Evaluative and Generative Module specifications |
+| `#conduit` | § 4 — Communicative Conduit: pacing, latency matching, feedback loops |
+| `#specification` | § 5 — Canonical technical specification table |
+| `#taxonomy` | § 6 — Substrate taxonomy (carbon / silicon / coupled) |
+| `#limitations` | § 7 — Epistemic status, limits, and research agenda |
